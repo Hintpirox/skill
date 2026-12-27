@@ -1,1 +1,20 @@
-# skill
+# Skill — All-Rounder Agent Skills Repo
+
+Harman da apna skill repo. Har category da code/rule ik jagah, taaki agent nu har vaar sikhana na pave.
+
+## Categories
+- animation/ — movement, walk, emotion, styles (Roblox, anime, Pixar, clay, 2D, horror, funny, emotional, action)
+- character/ — identity, haircut, clothes, faces, consistency
+- environment/ — town, house, shop, cars, people, rain, lightning, full scenes
+- voice-music/ — narrator/character voices, emotion, whisper, music, sound
+- captions-poster/ — captions inside screen, poster cover, tags, comment question
+- story-script/ — hook, parts, cliffhanger, one secret one question, collage reference
+- video-production/ — storyboard, demo first, render, highest quality, check frames
+- web-ui/ — web apps, UI, generative widgets
+- tools-setup/ — Antigravity, skills install, env setup, token saving
+
+## Rules
+- Demo/storyboard first, then full render
+- No empty scenes, background alive
+- Reuse code/characters/places, save new builds
+- Check frames/voices before delivery
