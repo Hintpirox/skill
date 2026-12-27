@@ -18,3 +18,10 @@ Harman da apna skill repo. Har category da code/rule ik jagah, taaki agent nu ha
 - No empty scenes, background alive
 - Reuse code/characters/places, save new builds
 - Check frames/voices before delivery
+
+## External skill repos (reference)
+- https://github.com/CloudAI-X/threejs-skills — Three.js skills
+- https://github.com/bradautomates/claude-video — Claude video
+- https://github.com/JuneYaooo/rea-video — rea-video
+- https://github.com/AustinZ21/cinematic-skills — cinematic skills
+- https://github.com/anthropics/skills/tree/main/skills/webapp-testing — webapp testing
