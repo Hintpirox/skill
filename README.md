@@ -30,3 +30,11 @@ Harman da apna skill repo. Har category da code/rule ik jagah, taaki agent nu ha
 - https://github.com/playlikemen/roblox-reels-skill — Roblox reels skill
 
 Markdown from the above repos is copied category-wise in this repo with attribution; see ATTRIBUTION.md for licenses (MIT / Apache-2.0). No code, scripts, hooks, or binaries copied.
+
+## Code snippets (original, ready to use)
+animation/walk.js emotion.js camera.js | character/leo.js dealer.js mom.js crowd.js
+environment/town.js scrap-shop.js house.js rain-lightning.js day-night.js
+voice-music/tts.py music.py sfx.py | captions-poster/captions.py poster.py hashtags.py
+story-script/script-template.md collage-prompt.md
+video-production/render.py storyboard.py check-frames.py assemble.py
+web-ui/widget.html landing.html | tools-setup/setup.md
