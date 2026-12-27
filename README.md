@@ -38,3 +38,16 @@ voice-music/tts.py music.py sfx.py | captions-poster/captions.py poster.py hasht
 story-script/script-template.md collage-prompt.md
 video-production/render.py storyboard.py check-frames.py assemble.py
 web-ui/widget.html landing.html | tools-setup/setup.md
+
+## Reference style: phone-trap (Derpy)
+Studied 2026-12-27 from @derpyanimateseverything "I'm Trapped Inside Your Phone"
+https://www.instagram.com/reel/DhabYRUPb1x/ — method/style/quality only,
+original code and rules, no copied script/dialogue/assets.
+- story-script/derpy-phone-style.md — hook, loop, anchor, escalation, callback
+- animation/derpy-phone-effects.js — giant thumb, erase wipe, sky crack,
+  stacking tower, human ladder, barrier bird
+- environment/derpy-town.js — bright school street, wet road, full scene
+- character/red-hoodie-boy.js — hero back-view pointing at sky
+- captions-poster/one-word-captions.py — one word centre, pop-in
+- voice-music/derpy-narration.md — single narrator pace/emotion/SFX
+- video-production/derpy-quality-check.md — quality bar + reject list
