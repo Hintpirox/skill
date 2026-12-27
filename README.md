@@ -25,3 +25,8 @@ Harman da apna skill repo. Har category da code/rule ik jagah, taaki agent nu ha
 - https://github.com/JuneYaooo/rea-video — rea-video
 - https://github.com/AustinZ21/cinematic-skills — cinematic skills
 - https://github.com/anthropics/skills/tree/main/skills/webapp-testing — webapp testing
+- https://github.com/CocajolaOffical/town-story-engine — town story engine
+- https://github.com/laSenu/roblox-in-this-town — Roblox in this town
+- https://github.com/playlikemen/roblox-reels-skill — Roblox reels skill
+
+Markdown from the above repos is copied category-wise in this repo with attribution; see ATTRIBUTION.md for licenses (MIT / Apache-2.0). No code, scripts, hooks, or binaries copied.
