@@ -20,3 +20,12 @@ look like the sample, only moving. Simple/flat render = reject, fix, re-render.
 ## Check
 - video-production/frame-check.py on extracted frames before showing Harman.
 - Highest quality 1080x1920 file only, never phone preview/compressed.
+
+## Environment checklist (famous-video bar, 2026-12-27)
+Every scene has 3 layers — empty background = reject:
+- [ ] Background: mountains and/or buildings skyline far, sky not blank
+- [ ] Midground: shops/buildings with signs+windows, road with markings, vehicles moving (cars/buses, train if town wide shot)
+- [ ] Foreground: walkway, grass, trees/bushes/flowers, street lights, benches
+- [ ] Life: people walking/crossing/sitting/playing, shopkeeper, crowd moving — nobody frozen
+- [ ] Light: shadows visible; sunset/night = window lights + street glow + headlights
+Use environment/world.js + vehicles.js + crowd-life.js + lighting-detail.js.

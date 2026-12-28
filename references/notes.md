@@ -127,3 +127,12 @@ Do NOT copy script/story.
 ## Sample 28 — zaylento lie stone (2026-12-27, Harman sent, high level)
 2.00M plays, 151k likes. Match: rule shown on body, stone effect quality, town crowd, captions, cliffhanger.
 Do NOT copy script/story.
+
+## Environment checklist — famous In-this-town videos (2026-12-27, Harman observation)
+Full surrounding environment in every frame, never empty background:
+- Far background: mountains (snow tops), buildings skyline with lit windows, sky/clouds
+- Midground: city blocks/shops with signs, streets/roads with centre markings + zebra crossing, cars/buses moving, train passing behind town, street lights
+- Foreground: walkways/sidewalks with seams, grass patches, trees, bushes, flowers, benches, lanterns
+- Life: people walking walkways, crossing road, sitting benches, kids playing ball, shopkeepers waving, crowd moving
+- Light: sun shadows day, warm window/street glow sunset+night, headlights night
+Code: environment/world.js, vehicles.js, crowd-life.js, lighting-detail.js
