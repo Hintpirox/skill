@@ -123,3 +123,7 @@ Do NOT copy script/story.
 ## Sample 27 — oddfordstories longest line (2026-12-27, Harman sent, high level)
 1.70M plays, 70.6k likes. Match: giant line crowd formation, zoom-out reveal, curiosity ending.
 Do NOT copy script/story.
+
+## Sample 28 — zaylento lie stone (2026-12-27, Harman sent, high level)
+2.00M plays, 151k likes. Match: rule shown on body, stone effect quality, town crowd, captions, cliffhanger.
+Do NOT copy script/story.
