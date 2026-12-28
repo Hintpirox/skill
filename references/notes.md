@@ -205,3 +205,7 @@ Match: maker knows every jump, first viewer does not — test hook/scene on fres
 where viewer gets stuck/confused is where video loses them. Same for our storyboard/demo:
 show demo, fix confusion before full render. Comment-one-word ending for group/Part 2.
 Do NOT copy script/story.
+
+## Sample 36 — varunmahaan_ twelve words (2026-12-27, Harman sent)
+23k plays. Technique words, use where needed, match quality only, do not copy script:
+procedural noise, normal mapping, roughness map, ambient occlusion, cascaded shadow maps, subsurface scattering, planar reflection, water caustics, fresnel rim light, volumetric fog, emissive bloom, filmic tone mapping.
