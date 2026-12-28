@@ -19,6 +19,13 @@ Harman order 2026-12-27: videos/photos he sent + famous searched samples, catego
 - [flying](flying/README.md) — README + prompt.md + 3d-view.jpg
 - [faces-emotion](faces-emotion/README.md) — README + prompt.md + 3d-view.jpg
 
+- [poster-cover](poster-cover/README.md) — README + prompt.md + 3d-view.jpg
+- [caption-style](caption-style/README.md) — README + prompt.md + 3d-view.jpg
+- [voice](voice/README.md) — README + prompt.md + 3d-view.jpg
+- [music](music/README.md) — README + prompt.md + 3d-view.jpg
+- [mistakes](mistakes/README.md) — README + prompt.md + 3d-view.jpg
+- [leo-sheet](leo-sheet/README.md) — README + prompt.md + 3d-view.jpg
+
 - [notes.md](notes.md) — Samples 1-31 list
 - market/harman-sample-market-balloon.jpg — Harman sent sample still (quality bar)
 
