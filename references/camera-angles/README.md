@@ -23,3 +23,6 @@ See `3d-view.jpg` in this folder (generated reference sheet crop) and `prompt.md
 ## Rule
 Do NOT copy script/story/characters from any sample. Match quality, place, camera, light, detail only. Script always own and changes.
 Only high quality proper best — basic/normal frames are rejected, never added here.
+
+## Technique words — playzy_games (2026-12-27)
+Motion blur from camera move with hero sharp, chunk streaming for endless zoom-out reveal (playzy_games Samples 32-33). Use where needed; match quality/place only, do not copy script.

@@ -151,3 +151,57 @@ Do NOT copy script/story.
 ## Sample 31 — loreshiftvideos mayor dog (2026-12-27, Harman sent, high level)
 2.24M plays, 77.8k likes. Match: town square crowd, dog character, suspense pick moment, captions.
 Do NOT copy script/story.
+
+## Account check — playzy_games (2026-12-27, Harman sent profile)
+9,551 followers at check. 13 posts returned: 3 technique reels below + growth/hiring,
+game-submission and browser-game showcase posts (city-street racing, tuk-tuk delivery,
+puzzles, empire building; HTML5/WebGL), stories, and one unrelated older reel.
+Rule from Harman: use these words/techniques in videos where needed, match quality/place
+only, do NOT copy script/story. Add one technique at a time and test before stacking more.
+
+## Sample 32 — playzy_games open-world technique words (2026-12-27)
+768,543 plays, 30,311 likes, 4,220 comments. https://www.instagram.com/reel/Dhc8W6TJ8xR/
+Match / use where needed:
+- Perlin noise — natural mountains/terrain, not repeated cones
+- Spline road — curved road following terrain, not straight strips
+- Inverse kinematics — hands/feet truly grip bike, cycle, shovel, railing
+- Splat mapping — grass/stone/snow/dirt blend on ground, no hard colour edges
+- Water shader — lake/river shine, ripples, reflection
+- Poisson scatter — trees/grass/props natural spacing, never clumped or grid rows
+- Wind shader — grass, trees, clothes, hair move in wind
+- Volumetric clouds — thick 3D clouds with light inside, not flat stickers
+- Atmospheric scattering — evening sky colour, distance haze, depth
+- Chunk streaming — big/endless town loads in pieces, no pop-in, no slowdown
+Code already in repo: environment/perlin-noise.js, spline-roads.js, splat-mapping.js,
+water-shader.js, poisson-scatter.js, wind-shader.js, volumetric-clouds.js,
+atmosphere-scattering.js, chunk-streaming.js, animation/inverse-kinematics.js
+Do NOT copy script/story.
+
+## Sample 33 — playzy_games racing technique words (2026-12-27)
+480,775 plays, 13,837 likes, 492 comments. https://www.instagram.com/reel/DhcwWjDREy7/
+Match / use where needed (vehicles, streets, crowd, light, camera):
+- Loft geometry — smooth vehicle body from cross-sections, separate wheels/wings
+- Canvas textures — asphalt rubber marks, red/white kerbs, paint, sign boards
+- Shadow mapping — one sun, soft shadows following the hero/vehicle
+- GPU instancing — thousands of crowd fans, trees, fence posts without slowdown
+- Racing-line AI — background vehicles/people follow best path, brake, overtake naturally
+- Sky shader — golden evening sky reflected in glossy paint/windows
+- God rays + bloom — sun rays through trees/buildings, light glow (toggle off if slow)
+- Particle system — sparks, tyre smoke, dust, gold sparkle, rain splash
+- Motion blur — background/camera blur, hero stays sharp (toggle off if slow)
+- HUD overlay — only if story needs counter/score/map; never cover captions/faces
+Do NOT copy script/story, team names, logos, or track.
+
+## Sample 34 — playzy_games voxel tiny worlds (2026-12-27)
+10,758 plays, 201 likes. https://www.instagram.com/reel/DhcuEl6Reu3/
+Match: voxel/block-built tiny worlds under one big sky, snow detail, finished scene vs
+scene-view comparison, frame-by-frame build reveal, wave-back emotional beat.
+Use where needed: blocky town build-up shots, before/after reveal.
+Do NOT copy script/story.
+
+## Sample 35 — playzy_games playtest / first-viewer rule (2026-12-27)
+Reel https://www.instagram.com/reel/DhesqdkRPnQ/ (plays not returned, 44 comments).
+Match: maker knows every jump, first viewer does not — test hook/scene on fresh eyes,
+where viewer gets stuck/confused is where video loses them. Same for our storyboard/demo:
+show demo, fix confusion before full render. Comment-one-word ending for group/Part 2.
+Do NOT copy script/story.
