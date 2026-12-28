@@ -107,3 +107,10 @@ Do NOT copy script/story.
 ## Sample 22 — goopie.yt pancakes (2026-12-27, Harman sent, high level only)
 1.08M plays, 53.6k likes. Match: impossible giant place quality, stack layers detail, crowd, zoom-out reveal, captions.
 Do NOT copy script/story.
+
+## Sample 23 — zaneetv plug (2026-12-27, Harman sent, high level)
+2.28M plays, 95.6k likes. Match: moral choice hook, suspense close-ups, comment decision ending.
+Do NOT copy script/story.
+## Sample 24 — cacaloxofficial crush mom (2026-12-27, Harman sent, high level)
+1.76M plays, 172k likes. Match: relatable school/home emotion, funny embarrassment faces, captions.
+Do NOT copy script/story.
