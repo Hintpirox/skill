@@ -51,3 +51,13 @@ original code and rules, no copied script/dialogue/assets.
 - captions-poster/one-word-captions.py — one word centre, pop-in
 - voice-music/derpy-narration.md — single narrator pace/emotion/SFX
 - video-production/derpy-quality-check.md — quality bar + reject list
+
+## Quality: match sample still (2026-12-27)
+Sample still quality is the bar — detailed faces, cloth texture, soft light,
+saturated colours, depth, full background. Flat/simple frame = reject.
+- animation/camera-angles.js — wide/medium/close-up/low/high/over-shoulder,
+  push-in, zoom-out reveal, dolly, pan-follow-flying, no jump cuts, faces not cut
+- animation/flying.js — natural flight, wind swirls, tilt, spacing, takeoff/landing
+- character/detail.js — hair, hoodie strings/pocket, jeans folds, shoes, backpack
+- environment/detail.js — market crates/lanterns/bunting/cobblestone, house, school
+- video-production/quality.md + frame-check.py — still-vs-sample check, reject list
