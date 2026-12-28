@@ -19,3 +19,10 @@ Do NOT copy script/story.
 ## Sample 5 — bookcase.stories mystery (2026-12-27, Harman sent)
 777k plays, 101s. Match: emotional mystery mood, dark light, detective places, slow suspense pacing, captions.
 Do NOT copy script/story.
+
+## Sample 6 — jexarioo colors (2026-12-27, Harman sent)
+1.88M plays. Match: grey-to-colour reveal quality, town places, emotional hook, captions.
+Do NOT copy script/story.
+## Sample 7 — 3dsztories monster (2026-12-27, Harman sent)
+Match: anime/Roblox mix quality, inner monster effect, dark mood, captions.
+Do NOT copy script/story.
