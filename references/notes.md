@@ -15,3 +15,7 @@ Do NOT copy script/story.
 ## Sample 4 — zaylento invisible (2026-12-27, Harman sent)
 701k plays, 126s. Match: emotional relatable rule, invisible effect quality, town places, captions, suspense ending.
 Do NOT copy script/story.
+
+## Sample 5 — bookcase.stories mystery (2026-12-27, Harman sent)
+777k plays, 101s. Match: emotional mystery mood, dark light, detective places, slow suspense pacing, captions.
+Do NOT copy script/story.
