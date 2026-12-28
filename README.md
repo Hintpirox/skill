@@ -61,3 +61,17 @@ saturated colours, depth, full background. Flat/simple frame = reject.
 - character/detail.js — hair, hoodie strings/pocket, jeans folds, shoes, backpack
 - environment/detail.js — market crates/lanterns/bunting/cobblestone, house, school
 - video-production/quality.md + frame-check.py — still-vs-sample check, reject list
+
+## World techniques — use in every video where needed area (2026-12-27)
+Harman rule: use these in every video in the area where needed — do not skip
+when the scene has that area. Original code, ready to use.
+- environment/perlin-noise.js — mountains/terrain/clouds, seeded fbm, no flat ground
+- environment/spline-roads.js — curved roads/paths, sidewalks, lights, car/train routes
+- animation/inverse-kinematics.js — feet plant, hands grab props, natural knees/elbows
+- environment/splat-mapping.js — grass/dirt/rock/sand blend, no hard ground borders
+- environment/water-shader.js — river/lake/fountain/wet street, ripples + sun glint
+- environment/poisson-scatter.js — trees/grass/crowd/crates natural spacing, no clumps
+- environment/wind-shader.js — trees/grass/flags/bunting/hair/clothes sway, gusting
+- environment/volumetric-clouds.js — puffy lit clouds, sunset/storm/flying sky depth
+- environment/atmosphere-scattering.js — sky/sunset/haze/sun glow, mountain depth, fog match
+- environment/chunk-streaming.js — big town LOD streaming, zoom-out/flying, hero area pinned
