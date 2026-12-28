@@ -143,3 +143,7 @@ Do NOT copy script/story.
 ## Environment additions (Harman, 2026-12-27)
 Banks, buildings, street lights, trash cans, benches, bus stop, sign boards, cycles.
 Night: dark sky, stars, moon, street light glow, warm window lights.
+
+## Sample 30 — rulebreakrworlds button (2026-12-27, Harman sent)
+776k plays, 81k likes. Match: choice button hook, red/blue contrast, comment vote ending.
+Do NOT copy script/story.
