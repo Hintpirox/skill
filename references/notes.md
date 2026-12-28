@@ -209,3 +209,8 @@ Do NOT copy script/story.
 ## Sample 36 — varunmahaan_ twelve words (2026-12-27, Harman sent)
 23k plays. Technique words, use where needed, match quality only, do not copy script:
 procedural noise, normal mapping, roughness map, ambient occlusion, cascaded shadow maps, subsurface scattering, planar reflection, water caustics, fresnel rim light, volumetric fog, emissive bloom, filmic tone mapping.
+
+## Sample 37 — zaylento seesaw quality target (2026-12-27, Harman wants this level)
+1.25M plays. Harman wants same quality, animation speed, character type, movement, everything at this level.
+Match: smooth fast scene changes every 3-4s, hook first 2s, character movement natural, faces/clothes detail, full environment, captions.
+Do NOT copy script/story/characters exact — quality/movement level only, own Leo/story.
