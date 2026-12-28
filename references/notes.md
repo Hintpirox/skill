@@ -7,3 +7,7 @@ Do NOT copy script — quality/place only.
 3.5M plays, 193k likes, 129s. Town rule hook style.
 Match quality/place/camera only: bright saturated Roblox town, full scenes, big readable captions, hook first line, rule shown on screen, escalation each scene, ending question.
 Do NOT copy script/story.
+
+## Sample 3 — clipsehq_ hills breathe (2026-12-27, Harman sent)
+779 plays, 39s. Match: vote A/B comment ending, viewer decides Part 2, nature/hills place quality, suspense mood.
+Do NOT copy script/story.
