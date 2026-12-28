@@ -103,3 +103,7 @@ Do NOT copy script/story.
 Hook summary: town searches billion puzzle pieces for the gold one.
 Match: crowd search scenes, puzzle/gold glow effect, town places full of detail, counter/escalation, wide camera, captions.
 Do NOT copy script/story.
+
+## Sample 22 — goopie.yt pancakes (2026-12-27, Harman sent, high level only)
+1.08M plays, 53.6k likes. Match: impossible giant place quality, stack layers detail, crowd, zoom-out reveal, captions.
+Do NOT copy script/story.
