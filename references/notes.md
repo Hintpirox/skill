@@ -11,3 +11,7 @@ Do NOT copy script/story.
 ## Sample 3 — clipsehq_ hills breathe (2026-12-27, Harman sent)
 779 plays, 39s. Match: vote A/B comment ending, viewer decides Part 2, nature/hills place quality, suspense mood.
 Do NOT copy script/story.
+
+## Sample 4 — zaylento invisible (2026-12-27, Harman sent)
+701k plays, 126s. Match: emotional relatable rule, invisible effect quality, town places, captions, suspense ending.
+Do NOT copy script/story.
