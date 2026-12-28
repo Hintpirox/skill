@@ -114,3 +114,12 @@ Do NOT copy script/story.
 ## Sample 24 — cacaloxofficial crush mom (2026-12-27, Harman sent, high level)
 1.76M plays, 172k likes. Match: relatable school/home emotion, funny embarrassment faces, captions.
 Do NOT copy script/story.
+
+## Sample 25 — protx1 Messi match (2026-12-27, Harman sent, high level)
+5.78M plays, 730k likes. Match: stadium crowd quality, emotional sports faces, camera angles, captions.
+Do NOT copy script/story.
+## Sample 26 — bookcase missing friend P3 duplicate check (2026-12-27)
+940k plays — already Sample in 11-21 set, noted duplicate, no new rule.
+## Sample 27 — oddfordstories longest line (2026-12-27, Harman sent, high level)
+1.70M plays, 70.6k likes. Match: giant line crowd formation, zoom-out reveal, curiosity ending.
+Do NOT copy script/story.
