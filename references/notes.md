@@ -136,3 +136,10 @@ Full surrounding environment in every frame, never empty background:
 - Life: people walking walkways, crossing road, sitting benches, kids playing ball, shopkeepers waving, crowd moving
 - Light: sun shadows day, warm window/street glow sunset+night, headlights night
 Code: environment/world.js, vehicles.js, crowd-life.js, lighting-detail.js
+
+## Sample 29 — blocky.taless giants forest (2026-12-27, Harman sent)
+709k plays, 39.9k likes. Match: forest/giant scale, choice ending, environment detail.
+Do NOT copy script/story.
+## Environment additions (Harman, 2026-12-27)
+Banks, buildings, street lights, trash cans, benches, bus stop, sign boards, cycles.
+Night: dark sky, stars, moon, street light glow, warm window lights.
