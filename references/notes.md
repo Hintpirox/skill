@@ -37,3 +37,69 @@ Do NOT copy script/story.
 ## Sample 10 — prettysmart.app door (2026-12-27, Harman sent)
 20k plays. Match: relatable house/door place, tag-friend ending, question comment.
 Do NOT copy script/story.
+
+## Sample 11 — toslowblox DJ kid (2026-12-27, Harman sent)
+211k plays, 23.4k likes, 126s. https://www.instagram.com/reel/DgBd7f5NA9Z/
+Hook summary: secret-identity town kid reveal.
+Match: night party/stage place detail, crowd energy, identity-reveal pacing, close-up reaction, big captions, suspense before reveal.
+Do NOT copy script/story.
+
+## Sample 12 — eleven.forty.tales mom phone/car (2026-12-27, searched famous)
+3.06M plays, 126.9k likes. https://www.instagram.com/reel/DhX8ZQeBvTg/
+Hook summary: trusted voice vs danger outside window/door.
+Match: first-person horror framing, dark house interior, window/door suspense camera, whisper-level pacing, silence before scare, end question.
+Do NOT copy script/story.
+
+## Sample 13 — jexarioo giant shark (2026-12-27, searched famous)
+2.31M plays, 144.6k likes. https://www.instagram.com/reel/DhW2-9uAeFv/
+Hook summary: whole town pretends to be one giant creature.
+Match: impossible-scale wide reveal, crowd forming one shape, ocean/town place detail, zoom-out camera, bright saturated colours, big captions.
+Do NOT copy script/story.
+
+## Sample 14 — goopie.yt giant wolf bricks (2026-12-27, searched famous)
+1.19M plays, 90.5k likes. https://www.instagram.com/reel/DhZFdultIpY/
+Hook summary: giant wolf threatens villages, one brick village stands.
+Match: giant creature scale vs tiny houses, destruction/wind effects, village place detail, low-angle hero camera, rule shown on screen.
+Do NOT copy script/story.
+
+## Sample 15 — goopie.yt nail million (2026-12-27, searched famous)
+1.12M plays, 42.7k likes. https://www.instagram.com/reel/Dhbj_Xqtpjc/
+Hook summary: every hammered nail pays, last one pays huge.
+Match: money counter on screen, repetition escalation, close-up hands/tools, town work places, suspense before final payoff, captions.
+Do NOT copy script/story.
+
+## Sample 16 — bookcase.stories missing friend Part 3 (2026-12-27, searched famous)
+940k plays, 54.7k likes. https://www.instagram.com/reel/DhBQYMei_tl/
+Hook summary: missing friend, whole town searching.
+Match: emotional mystery mood, search crowd with lights, dark town places, slow pacing, part/cliffhanger structure, captions.
+Do NOT copy script/story.
+
+## Sample 17 — zaylento giant octopus (2026-12-27, searched famous)
+905k plays, 28.2k likes. https://www.instagram.com/reel/DhcMVAcg97o/
+Hook summary: a million people pretend to be one giant octopus.
+Match: crowd-shape formation, sea place detail, wide zoom-out reveal, movement sync, bright colours, big captions.
+Do NOT copy script/story.
+
+## Sample 18 — bookcase.stories playground slide Part 3 (2026-12-27, searched famous)
+863k plays, 37k likes. https://www.instagram.com/reel/DhBaeGtivgk/
+Hook summary: brother disappeared down a playground slide.
+Match: playground place detail, eerie normal-place horror, dark light, slow push-in camera, suspense silence, cliffhanger.
+Do NOT copy script/story.
+
+## Sample 19 — zaylento giant baby shadow (2026-12-27, searched famous)
+757k plays, 16.6k likes. https://www.instagram.com/reel/DhZbtE5AgbQ/
+Hook summary: town lives in shadow of a giant baby.
+Match: giant scale shadow over town, tiny crowd below, impossible place detail, low/high angle contrast, captions.
+Do NOT copy script/story.
+
+## Sample 20 — eleven.forty.tales elevator (2026-12-27, searched famous)
+488k plays, 5k likes. https://www.instagram.com/reel/DhVXhwYhnNX/
+Hook summary: elevator voice says two people, panel disagrees.
+Match: tight interior horror framing, intercom/panel close-ups, flicker light, whisper pacing, end question.
+Do NOT copy script/story.
+
+## Sample 21 — goopie.yt billion puzzle gold (2026-12-27, searched famous)
+359k plays, 15.3k likes. https://www.instagram.com/reel/DhanYUwtexm/
+Hook summary: town searches billion puzzle pieces for the gold one.
+Match: crowd search scenes, puzzle/gold glow effect, town places full of detail, counter/escalation, wide camera, captions.
+Do NOT copy script/story.
