@@ -147,3 +147,7 @@ Night: dark sky, stars, moon, street light glow, warm window lights.
 ## Sample 30 — rulebreakrworlds button (2026-12-27, Harman sent)
 776k plays, 81k likes. Match: choice button hook, red/blue contrast, comment vote ending.
 Do NOT copy script/story.
+
+## Sample 31 — loreshiftvideos mayor dog (2026-12-27, Harman sent, high level)
+2.24M plays, 77.8k likes. Match: town square crowd, dog character, suspense pick moment, captions.
+Do NOT copy script/story.
