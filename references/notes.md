@@ -2,3 +2,8 @@
 ## Sample 1 — Fly market still (2026-12-27, Harman sent)
 Match: detailed faces, cloth texture, market stalls fruit crates lanterns bunting cobblestone, natural flying with wind swirls, soft light/shadows, saturated colours, Leo red cap/hoodie/jeans/shoes detail.
 Do NOT copy script — quality/place only.
+
+## Sample 2 — goopie.yt reel Dfu8zkytdKI (2026-12-27, Harman sent)
+3.5M plays, 193k likes, 129s. Town rule hook style.
+Match quality/place/camera only: bright saturated Roblox town, full scenes, big readable captions, hook first line, rule shown on screen, escalation each scene, ending question.
+Do NOT copy script/story.
