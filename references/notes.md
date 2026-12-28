@@ -33,3 +33,7 @@ Do NOT copy script/story.
 ## Sample 9 — goopie.yt ball pit (2026-12-27, Harman sent)
 1.36M plays. Match: giant fun place, bright colours, crowd playing, camera wide reveal, captions.
 Do NOT copy script/story.
+
+## Sample 10 — prettysmart.app door (2026-12-27, Harman sent)
+20k plays. Match: relatable house/door place, tag-friend ending, question comment.
+Do NOT copy script/story.
