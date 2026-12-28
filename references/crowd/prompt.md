@@ -1,0 +1,2 @@
+# Regenerate prompt — crowd
+Vertical 9:16, high-quality 3D Roblox-style town animation still, cinematic soft light, saturated colours, detailed textures, Crowd forming shapes, walking, reacting, varied clothes/faces, spacing no clump. Full environment, foreground/midground/background layers, people/props for scale, no empty areas, no text, no watermark. Proper best quality only, not flat, not simple.

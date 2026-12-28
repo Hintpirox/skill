@@ -1,0 +1,2 @@
+# Regenerate prompt — banks
+Vertical 9:16, high-quality 3D Roblox-style town animation still, cinematic soft light, saturated colours, detailed textures, Bank building columns, glass doors, ATM, sign BANK, queue, vault hint, steps. Full environment, foreground/midground/background layers, people/props for scale, no empty areas, no text, no watermark. Proper best quality only, not flat, not simple.

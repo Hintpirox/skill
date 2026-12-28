@@ -1,0 +1,2 @@
+# Regenerate prompt — camera-angles
+Vertical 9:16, high-quality 3D Roblox-style town animation still, cinematic soft light, saturated colours, detailed textures, Wide establishing, zoom-out reveal, low giant, high Leo alone, close face, over-shoulder, push-in. Full environment, foreground/midground/background layers, people/props for scale, no empty areas, no text, no watermark. Proper best quality only, not flat, not simple.

@@ -1,0 +1,2 @@
+# Regenerate prompt — lights
+Vertical 9:16, high-quality 3D Roblox-style town animation still, cinematic soft light, saturated colours, detailed textures, Street lights glow, window warm light, lanterns, headlights, sun shadows, sunset rim. Full environment, foreground/midground/background layers, people/props for scale, no empty areas, no text, no watermark. Proper best quality only, not flat, not simple.

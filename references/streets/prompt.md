@@ -1,0 +1,2 @@
+# Regenerate prompt — streets
+Vertical 9:16, high-quality 3D Roblox-style town animation still, cinematic soft light, saturated colours, detailed textures, Roads centre markings, zebra crossing, walkways seams, curbs, cobblestone market. Full environment, foreground/midground/background layers, people/props for scale, no empty areas, no text, no watermark. Proper best quality only, not flat, not simple.
