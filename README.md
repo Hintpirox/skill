@@ -21,4 +21,4 @@ Learn style / quality / craft only. Never copy another creator's script, charact
 - voice-music/ natural storytelling voice, music dynamics
 - story-script/ one fact, hook, twist, comment ending
 - references/ style notes + generation prompts only (no downloaded media)
-- skills/ production + reference-repo skills, incl. `skills/zack-d-tutorial-method.md` (tutorial method notes + links)
+- skills/ production + reference-repo skills, incl. `skills/zack-d-tutorial-method.md` (tutorial method notes + links) and `skills/zack-d-style-skill/` (AI With Shane kit, text/code copy; binary models/textures in Drive folder linked in its README)
