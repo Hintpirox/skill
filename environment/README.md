@@ -1,6 +1,10 @@
-# Environment
-- No empty scenes. Town: shops, signs, cars passing, people walking, trees, birds.
-- Scrap shop full: old TVs, fans, bicycles, wires, bottles, rusted metal piles. Radio dug from pile, dust falls.
-- House outside: small house, garden, windows warm light. Inside: bed, table, clothes, books, posters, family photos.
-- Mom visible cooking/serving, food on table. Rain, lightning flash window, thunder, trees shaking, light flicker.
-- Background alive always: cars, people, lights, clouds, rain.
+# Environment — Full, Lived-In, Never Empty
+
+Every scene layered: foreground, midground character, background life.
+- Cafe: tables, waiter, customers, counter, menu, hanging lights, windows, steam.
+- Street/market: buildings, banks, shops, street lights, trash cans, benches, bus stop, signs, trees, grass, roads, walkways, cars, buses, cycles, crowd moving.
+- School/home/bathroom: furniture, props, mirror, window light, personal items.
+- Mountains/city skyline in distance where outdoor.
+- Night: stars, moon, warm windows, street lights.
+- Micro-props reward pausing: handwritten original notes, mug, pen, bags, posters.
+- No empty/basic scene. If place should be full, fill it and move it.

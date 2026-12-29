@@ -1,5 +1,13 @@
 # Voice & Music
-- Narrator + character own distinct voices. Emotional up/down, slow, pauses, whisper scary/secret, end soft light whisper not heavy.
-- Real dialogues like people talk. Hook high, suspense low/slow, climax forceful.
-- Radio help voice scary: old, crackly, weak, far, slow, trapped begging. Music stops, only crackle/rain.
-- Music soft sad nostalgic piano, copyright-safe style, soft under voice, silence before twist. Rain/thunder sounds.
+
+Voice:
+- Natural storytelling, like telling a friend. Never flat reading from paper.
+- Emotion up/down, stress important words, pause before twist, whisper secret/scary line.
+- Narrator tells story; characters speak only their own lines, distinct voices.
+- End question clear, not heavy/deep trailer voice.
+
+Music:
+- Soft under voice, rise at twist, drop to 1s silence before final question.
+- Volume up/down where needed, never flat same volume whole video.
+- Scene sounds where useful: cafe, street, mirror room tone, night.
+- Copyright-safe music only.

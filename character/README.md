@@ -1,5 +1,8 @@
 # Character
-- Leo same every scene/part: boys fade haircut, red cap, red hoodie details, jeans, shoes, same face.
-- Good real clothes everyone, no plain flat colours. Dealer old white beard worn clothes. Mom home clothes.
-- Real, emotional, relatable. Small relatable lines (cheap/almost free joy).
-- Characters consistent face/clothes, no mismatch. Narrator tells story, characters own lines only.
+
+- Same face, hair, clothes in every scene. Normal face/eyes proportions, detailed not blocky.
+- Detailed skin, hair strands, fabric weave at close-up.
+- Expressions change with story: curious -> shocked -> understanding. Eyebrows/mouth move.
+- Brand logo: InnerExplain on shirt front (clean badge, readable) and cafe/shop sign. Logo is good, keep it.
+- Add more characters where scene needs them: waiter, customers, students, crowd, family. Never one character in an empty place.
+- Original character only. Do not copy Zack D Films character/shirt/name.
