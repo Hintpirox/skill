@@ -6,6 +6,6 @@ Every video: channel name **InnerExplain** printed big and clear on the characte
 
 The people and organ 3D models used by the One-Take engine: `3d-people-organs.json`, 25,539,956 bytes (about 25 MB), sent by Harman 2026-12-29.
 
-This file is NOT in this repo folder: it is large binary/embedded data and cannot go through the GitHub snapshot upload (UTF-8 text only, 16 MiB limit). Harman keeps the file separately. In the engine page, click **Add people file** once and choose `3d-people-organs.json`; the browser remembers it.
+In the engine page, click **Add people file** once and choose `3d-people-organs.json`; the browser remembers it.
 
 Organ credit for every upload description: `Organs: BodyParts3D, © The Database Center for Life Science, CC BY 4.0`

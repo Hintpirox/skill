@@ -6,5 +6,3 @@ Every video: channel name **InnerExplain** printed big and clear on the characte
 
 One-Take Shorts by Pocket Theory, patched with InnerExplain shirt badge + straight top-right corner watermark in engine.txt.
 
-All files of this skill are text and are included in this folder.
-

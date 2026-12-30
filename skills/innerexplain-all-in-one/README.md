@@ -6,5 +6,3 @@ Every video: channel name **InnerExplain** printed big and clear on the characte
 
 Combined skill: One-Take stage flow as master, best of Beckett and Zack History merged in, full environment that suits the story (blue only for inside-body macro), InnerExplain branding compulsory.
 
-All files of this skill are text and are included in this folder.
-
